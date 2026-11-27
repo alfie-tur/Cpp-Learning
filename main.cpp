@@ -29,5 +29,27 @@ int main() {
 
     cout << "\nYou can append ints to strings in a cout like this! The previous result is: " << result;
 
+    //if statements work as expected
+    bool value1 = false;
+    bool value2 = false;
+
+    //AND
+    if (value1 && value2) {
+        //this will not be displayed as it is checking "if value1 AND value2 are true then run"
+        cout << "\nthis won't display";
+    }
+
+    //NOT //Not reverses the result in C++
+    if (!(value1 && value2)) {
+        //this will run as it's checking "if value1 AND value2 are NOT both true then run"
+        cout << "\nthis will display as they are not equal";
+    }
+
+    //OR
+    if (value1 || value2) {
+        //this checks "if value1 OR value2 is true then run"
+        cout << "\nOne is true the other is not";
+    }
+
     return 0;
 }
