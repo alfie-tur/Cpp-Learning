@@ -10,6 +10,12 @@ int main() {
     int x = 32;
     int y = 12;
 
+    string name = "Alfie"; //string is lower case in c++
+    char inital = 'A';
+    float decimal = 3.14;
+    bool happens = false;
+
     cout << x+y;
+    cout << "\n" + name;
     return 0;
 }
