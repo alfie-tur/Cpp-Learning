@@ -27,5 +27,7 @@ int main() {
 
    //all math operators are the same as any other programming language
 
+    cout << "\nYou can append ints to strings in a cout like this! The previous result is: " << result;
+
     return 0;
 }
