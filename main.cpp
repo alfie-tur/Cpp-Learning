@@ -30,7 +30,7 @@ int main() {
     cout << "\nYou can append ints to strings in a cout like this! The previous result is: " << result;
 
     //if statements work as expected
-    bool value1 = false;
+    bool value1 = true;
     bool value2 = false;
 
     //AND
@@ -49,6 +49,20 @@ int main() {
     if (value1 || value2) {
         //this checks "if value1 OR value2 is true then run"
         cout << "\nOne is true the other is not";
+    }
+
+    //Relational Operators
+    //These are your comparison operators such as > < <= >= == !=
+    int a, b; //declare multiple variables of the same type
+
+    a = 3;
+    b = 8;
+
+    if (a > b) { //this condition will always be false
+        cout << "\nThe value of a is less than b";
+    }
+    if (a < b) { //this condition is always true
+        cout << "\nThe value of a is greater than b";
     }
 
     return 0;
