@@ -64,6 +64,23 @@ int main() {
     if (a < b) { //this condition is always true
         cout << "\nThe value of a is greater than b";
     }
+    if (a != b) {
+        cout << "\nThe value of a is not equal to b";
+    }
+
+    //Basic input and output
+    //In C++ you have cout for output and cin for input
+
+    int age;
+
+    cout << "\nEnter your age: ";
+
+    //taking input from the user:
+    cin >> age;
+
+    cout << "\nYou are " << age << " years old";
+
+    //Control statements (if else statements)
 
     return 0;
 }
