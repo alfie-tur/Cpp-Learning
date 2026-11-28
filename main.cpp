@@ -81,6 +81,47 @@ int main() {
     cout << "\nYou are " << age << " years old";
 
     //Control statements (if else statements)
+    int number;
+
+    cout << "\nEnter your number: ";
+    cin >> number;
+
+    if (number >= 10) {
+        cout << "\nYour number is greater than or equal to 10";
+    }
+    else {
+        cout << "\nYour number is less than 10";
+    }
+    //Nested if statements
+
+    if (age >= 18) {
+        if (age >= 21) {
+            cout << "\nYou can drink alcohol anywhere";
+        }
+        else {
+            cout << "\nYou can't drink in the US, but can drink in the UK";
+        }
+    }
+    else {
+        cout << "\nYou can't drink";
+    }
+
+    //Multi-way decision if else statement
+    int score = 80;
+
+    //multiple if else statements to meet certain criteria, if first is false it checks the second and if second is false it checks the third all the way to the else
+    if (score >= 80) {
+        cout << "\nDistinction";
+    }
+    else if (score >= 60) {
+        cout << "\nMerit";
+    }
+    else if (score >= 40) {
+        cout << "\nPass";
+    }
+    else {
+        cout << "\nFail";
+    }
 
     return 0;
 }
