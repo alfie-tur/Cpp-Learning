@@ -207,7 +207,65 @@ int main() {
         }
     }
 
+    //Pointers
+    //a pointer is an object that contains a memory address which is often linked to the location of another object as a variable
+    //variables are stored in RAM, RAM consists of memory cells which are a byte long in size and contain a unique address
 
+    //analogy of RAM using houses on a street:
+    //int house_white
+    //currently house_white does not have a value stored in it so we give it a value of 50
+    //house_white = 50;
+    //this now stores the value of 50 in house_white, house_white is now a unique number stored in memory
+    //if house_white was number 500 in memory, then we would know that the house is between houses 499 and 501 when searching for it
+    //the general form of declaring a pointer is: variable_type *variable_name;
+
+    //the & symbol is known as the address of an operator
+    //this operator would return the memory address of its operand
+    //the & operator would allow us to find where the house is located on the street
+    //house_red = &house_white
+    //this line would store the address of house_red into the variable house_white
+    //suppose the address of house_white is 500
+
+    //house_white = 50;
+    //house_blue = house_white;
+    //house_red = &house_white;
+
+    //the first line will store 50 in house_white
+    //the second line will store the value of 50 in house_blue
+    //the third line will store the address of the variable house_white, which is 500, into house_red
+
+    //the * symbol is known as the dereference operator. It basically takes a pointer to a value and then returns the value
+    //it returns the value of the variable located at the address specified by its operand
+
+    //house_search = *house_red;
+
+    //this will store the value of 50 in the house_search variable
+    //house_search asks house_red which value it is storing, it will show to be 500
+    //house_search will then go the location of where the house is located, which is 500 and enquire what the value is stored in that house
+    //that house which is the value of house_red will show the value 50
+    //therefore house_search will show 50
+
+    //example:
+
+    //house variables
+    int house_white;
+    int *house_red;
+    int house_search;
+    int house_blue;
+
+    house_white = 50;
+
+    //obtain address
+    house_red = &house_white;
+
+    //obtain value at address
+    house_search = *house_red;
+
+    //output the address value
+    cout << "\nAddress is " << house_red;
+
+    //output the value of the address
+    cout << "\nValue at address is " << house_search;
 
     return 0;
 }
