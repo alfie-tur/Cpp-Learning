@@ -177,6 +177,36 @@ int main() {
     } while (c < 21);
     //A do while loop will perform the loop once before checking the condition is met, so it will always run at least once
 
+    //Arrays
+    cout << c << "\n";
+    int sample[5] = {2, 4, 6, 8, 10};
+
+    //loop through array
+    for (int i = 0; i < 5; i++) {
+        cout << sample[i] << ", ";
+    }
+
+    //Two Dimensional Arrays
+    //a 2D array is an array where each of the first number contains a whole array of its own, like a table
+
+    cout << "\n";
+
+    //so this is like 3 arrays each with 5 values
+    //picture a table for storing data with 3 rows and 5 columns
+    int twoDimensional[3][5];
+
+    //loop through the first array
+    for (int i = 0; i < 3; i++) {
+
+        //loop through the second array
+        for (int j = 0; j < 5; j++) {
+
+            twoDimensional[i][j] = (i*5)+j+1;
+
+            cout << twoDimensional[i][j] << "\n";
+        }
+    }
+
 
 
     return 0;
