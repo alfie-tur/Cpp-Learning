@@ -132,29 +132,52 @@ int main() {
 
     switch (day) {
         case 1:
-            cout << "Monday";
+            cout << "Monday\n";
             break;
         case 2:
-            cout << "Tuesday";
+            cout << "Tuesday\n";
             break;
         case 3:
-            cout << "Wednesday";
+            cout << "Wednesday\n";
             break;
         case 4:
-            cout << "Thursday";
+            cout << "Thursday\n";
             break;
         case 5:
-            cout << "Friday";
+            cout << "Friday\n";
             break;
         case 6:
-            cout << "Saturday";
+            cout << "Saturday\n";
             break;
         case 7:
-            cout << "Sunday";
+            cout << "Sunday\n";
             break;
-        default:
-            cout << "\nInvalid number";
+        default: //default is used for when the input doesn't match anything else
+            cout << "\nInvalid number\n";
     }
+
+    //For Loops
+    for (int i = 0; i <= 3; i++) {
+        cout << i << ", ";
+    } //essentially the same as Java
+
+    //While Loops
+    int c = 0;
+    cout << "\n";
+    while (c < 11) {
+        cout << c << ", ";
+        c++;
+    }
+
+    //Do While Loops
+    cout << "\n";
+    do {
+        cout << c << ", ";
+        c++;
+    } while (c < 21);
+    //A do while loop will perform the loop once before checking the condition is met, so it will always run at least once
+
+
 
     return 0;
 }
