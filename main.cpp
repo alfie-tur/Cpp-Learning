@@ -267,5 +267,32 @@ int main() {
     //output the value of the address
     cout << "\nValue at address is " << house_search;
 
+    //Pointers and Arrays
+    //In C++ there is a close relationship with pointers and arrays
+
+    int arrayNumbers[5];
+
+    //reference operator of the pointer
+    int *p;
+
+    //return the memory address
+    p = &arrayNumbers[0];
+    *p = 10;
+
+    //increment pointers and set the values
+    p++; *p = 20;
+
+    p++; *p = 30;
+
+    p++; *p = 40;
+
+    p++; *p = 50;
+
+    //loop through the array and display the array and pointer elements
+    cout << "\n";
+    for (int i = 0; i < 5; i++) {
+        cout << arrayNumbers[i] << ", ";
+    }
+
     return 0;
 }
